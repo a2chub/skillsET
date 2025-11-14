@@ -1,0 +1,18 @@
+# このディレクトリはスキル作成用のテンプレートです
+#
+# 使い方:
+# 1. このディレクトリ全体をコピー
+#    cp -r library/_template library/your-new-skill
+#
+# 2. SKILL.md を編集
+#    - name を変更
+#    - description を記述
+#    - 機能の詳細を記述
+#
+# 3. README.md を編集
+#    - スキルの詳細説明を追加
+#
+# 4. 必要に応じて examples/ と templates/ を編集
+#
+# 5. .claude/skills/ にコピーしてテスト
+#    cp -r library/your-new-skill .claude/skills/
